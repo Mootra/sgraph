@@ -59,6 +59,8 @@ pytest tests/sgraph_test.py
 pytest tests/sgraph_test.py::test_deepcopy
 ```
 
+The `Tests` workflow runs all tests on Python 3.11 to 3.14 for each pull request and each push to `main`.
+
 ### Linting
 ```bash
 # Run flake8 (max line length: 100)
